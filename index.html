@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600&family=Rubik:wght@300..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Frontend Mentor | Intro component with sign up form</title>
+  </head>
+  <body>
+    <div class="container">
+      <section class="info-section">
+        <h1 class="info-header">Learn to code by watching others</h1>
+
+        <p>
+          See how experienced developers solve problems in real-time. Watching
+          scripted tutorials is great, but understanding how developers think is
+          invaluable.
+        </p>
+      </section>
+
+      <section class="sign-section">
+        <h3 class="sign-header">
+          <span>Try it free 7 days</span> then $20/mo. thereafter
+        </h3>
+        <form action="results.html" class="form">
+          <input
+            type="text"
+            class="input"
+            placeholder="First Name"
+            name="First Name"
+            required
+          />
+          <img
+            class="error-img non-display"
+            src="images/icon-error.svg"
+            alt="error img"
+            data-name="First Name"
+          />
+          <p class="error-msg non-display" data-name="First Name">
+            First Name cannot be empty
+          </p>
+          <input
+            type="text"
+            class="input"
+            placeholder="Last Name"
+            name="Last Name"
+            required
+          />
+          <img
+            class="error-img non-display"
+            src="images/icon-error.svg"
+            alt="error img"
+            data-name="Last Name"
+          />
+          <p class="error-msg non-display" data-name="Last Name">
+            Last Name cannot be empty
+          </p>
+          <input
+            type="email"
+            class="input"
+            placeholder="Email Address"
+            name="Email Address"
+            required
+          />
+          <img
+            class="error-img non-display"
+            src="images/icon-error.svg"
+            alt="error img"
+            data-name="Email Address"
+          />
+          <p class="error-msg non-display" data-name="Email Address">
+            Looks like this is not an email
+          </p>
+          <input
+            type="password"
+            class="input"
+            placeholder="Password"
+            name="Password"
+            required
+          />
+          <img
+            class="error-img non-display"
+            src="images/icon-error.svg"
+            alt="error img"
+            data-name="Password"
+          />
+          <p class="error-msg non-display" data-name="Password">
+            Password cannot be empty
+          </p>
+          <button>Claim your free trial</button>
+          <p class="notice">
+            By clicking the button, you are agreeing to our
+            <a href="#">Terms and Services</a>
+          </p>
+        </form>
+      </section>
+    </div>
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Ahmed Aqilah</a>.
+    </footer>
+  </body>
+  <script src="script.js"></script>
+</html>
