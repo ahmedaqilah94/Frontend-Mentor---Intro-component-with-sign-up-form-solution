@@ -17,17 +17,8 @@ a {
   text-decoration: none;
 }
 
-button {
-  background-color: transparent;
-  border: none;
-  cursor: pointer;
-  border: 0;
-}
-
 html {
   font-size: 62.5%;
-  scroll-behavior: smooth;
-  scroll-padding-top: 11rem;
 }
 
 /* --- */
@@ -137,6 +128,8 @@ body {
 }
 
 button {
+  cursor: pointer;
+  border: 0;
   width: 100%;
   padding: 0.9rem 0 0;
   background-color: rgb(56, 204, 140);
@@ -161,8 +154,11 @@ button {
   margin-top: -0.2rem;
   font-weight: 500;
 }
+.attribution { font-size: 0.6875rem; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
 
-@media (max-width: 750px) {
+
+@media (max-width: 75rem) {
   body {
     background-image: url("images/bg-intro-mobile.png");
   }
