@@ -1,97 +1,90 @@
-# Frontend Mentor - Intro component with sign up form solution
+# Frontend Mentor - Intro Component with Sign Up Form Solution
 
-This is a solution to the [Intro component with sign up form challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/intro-component-with-signup-form-5cf91bd49edda32581d28fd1). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
+This is my solution to the [Intro Component with Sign Up Form challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/intro-component-with-signup-form-5cf91bd49edda32581d28fd1).
 
-## Table of contents
+The project is a responsive sign-up form that provides client-side validation and clear feedback to help users identify and correct input errors.
+
+## Table of Contents
 
 - [Overview](#overview)
-  - [The challenge](#the-challenge)
+  - [The Challenge](#the-challenge)
   - [Screenshot](#screenshot)
-  - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Useful resources](#useful-resources)
+  - [Live Demo](#live-demo)
+- [My Process](#my-process)
+  - [Built With](#built-with)
+  - [Key Features](#key-features)
+  - [What I Learned](#what-i-learned)
+  - [Useful Resources](#useful-resources)
 - [Author](#author)
 
 ## Overview
 
-### The challenge
+### The Challenge
 
 Users should be able to:
 
-- View the optimal layout for the site depending on their device's screen size
-- See hover states for all interactive elements on the page
-- Receive an error message when the `form` is submitted if:
-  - Any `input` field is empty. The message for this error should say _"[Field Name] cannot be empty"_
-  - The email address is not formatted correctly (i.e. a correct email address should have this structure: `name@host.tld`). The message for this error should say _"Looks like this is not an email"_
+- View an optimal layout across different screen sizes.
+- See hover states for interactive elements.
+- Receive validation error messages when submitting the form if:
+  - Any required input field is empty.
+  - The email address is not formatted correctly.
+- See clear visual feedback for invalid inputs.
+- Correct their information and submit the form again.
 
 ### Screenshot
 
-![](./preview.png)
+![Sign Up Form Screenshot](./preview.png)
 
-### Links
+### Live Demo
 
-- Solution URL: [Add solution URL here](https://www.frontendmentor.io/solutions/sign-up-form-with-html-css-and-js-XB3pjCmjeC)
-- Live Site URL: [Add live site URL here](https://ahmedaqilah94.github.io/Frontend-Mentor---Intro-component-with-sign-up-form-solution/)
+- **Live Site:** [View Live Demo](https://ahmedaqilah94.github.io/Frontend-Mentor---Intro-component-with-sign-up-form-solution/)
+- **GitHub Repository:** [View Source Code](https://github.com/ahmedaqilah94/Frontend-Mentor---Intro-component-with-sign-up-form-solution)
+- **Frontend Mentor Solution:** [View My Solution](https://www.frontendmentor.io/solutions/sign-up-form-with-html-css-and-js-XB3pjCmjeC)
 
-## My process
+## My Process
 
-### Built with
+### Built With
 
-- Semantic HTML5 markup
-- CSS custom properties
+- Semantic HTML5
+- CSS3 Custom Properties
 - Flexbox
 - CSS Grid
-- Desktop-first workflow
+- JavaScript (ES6+)
+- Responsive Web Design
+- Desktop-first Workflow
 
-### What I learned
+### Key Features
 
-```html
+- **Responsive Layout:** Adapts to different screen sizes.
+- **Form Validation:** Checks required fields and email formatting.
+- **Real-time Feedback:** Displays validation messages when users leave input fields.
+- **Visual Error States:** Highlights invalid inputs with custom styling.
+- **Interactive Form:** Allows users to correct errors and try submitting again.
 
-```
+### What I Learned
 
-```css
-.red-border {
-  border: 0.2rem solid hsl(0, 100%, 74%);
-  &::placeholder {
-    color: hsl(0, 100%, 74%);
-  }
-}
-```
+This project helped me improve my understanding of JavaScript DOM manipulation and form validation.
 
-```js
-const inputs = document.querySelectorAll("input");
+Key concepts I practiced include:
 
-inputs.forEach((input) => {
-  input.addEventListener("blur", (e) => {
-    const errorElements = document.querySelectorAll(
-      `[data-name="${e.target.name}"]`,
-    );
+- Selecting and manipulating multiple DOM elements using `querySelectorAll()`.
+- Handling user interactions with event listeners.
+- Using the `blur` event to validate inputs when users leave a field.
+- Accessing input properties such as `value` and `name`.
+- Using template literals to select related error elements dynamically.
+- Managing CSS classes with `classList.add()` and `classList.remove()`.
+- Providing visual feedback through dynamic placeholder and border styling.
+- Organizing validation logic to handle different input states.
 
-    if (!e.target.value) {
-      e.target.classList.add("red-border");
-      e.target.placeholder = "";
+One of the interesting parts of this project was connecting each input field with its corresponding error message using custom data attributes, making it easier to manage validation feedback dynamically.
 
-      errorElements.forEach((errorElement) => {
-        errorElement.classList.remove("non-display");
-      });
-    } else {
-      e.target.classList.remove("red-border");
+### Useful Resources
 
-      errorElements.forEach((errorElement) => {
-        errorElement.classList.add("non-display");
-      });
-    }
-  });
-});
-```
-
-### Useful resources
-
-- [Almadrasa](https://www.almdrasa.com/) - This is an amazing deploma which helped me finally understand HTML CSS JS.
+- [Almdrasa](https://www.almdrasa.com/) - An Arabic learning platform that helped me build a strong foundation in HTML, CSS, and JavaScript.
+- [MDN Web Docs](https://developer.mozilla.org/) - A valuable reference for JavaScript events, DOM manipulation, and form validation.
+- [Frontend Mentor](https://www.frontendmentor.io/) - A great platform for improving frontend development skills through practical projects.
 
 ## Author
 
-- Github - [Ahmed Aqilah](https://github.com/ahmedaqilah94)
-- Frontend Mentor - [@ahmedaqilah94](https://www.frontendmentor.io/profile/ahmedaqilah94)
+- **GitHub:** [Ahmed Aqilah](https://github.com/ahmedaqilah94)
+- **Frontend Mentor:** [@ahmedaqilah94](https://www.frontendmentor.io/profile/ahmedaqilah94)
